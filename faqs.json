@@ -1,0 +1,95 @@
+[
+  {
+    "category": "Orders & Shipping",
+    "question": "How long does shipping take?",
+    "patterns": [
+      "delivery time",
+      "when will my order arrive",
+      "shipping duration",
+      "track package",
+      "how fast is delivery"
+    ],
+    "answer": "Standard shipping takes 3–5 business days, and express shipping takes 1–2 business days."
+  },
+  {
+    "category": "Returns & Refunds",
+    "question": "What is the return policy?",
+    "patterns": [
+      "return item",
+      "refund policy",
+      "send back product",
+      "money back",
+      "return window"
+    ],
+    "answer": "You can return unopened items within 30 days of delivery for a full refund to your original payment method."
+  },
+  {
+    "category": "Account",
+    "question": "How do I reset my password?",
+    "patterns": [
+      "forgot password",
+      "cant login",
+      "change password",
+      "reset login",
+      "locked out of account"
+    ],
+    "answer": "Click 'Forgot Password' on the login page, enter your registered email, and use the reset link sent to your inbox."
+  },
+  {
+    "category": "Pricing & Discounts",
+    "question": "Do you offer student discounts?",
+    "patterns": [
+      "student offer",
+      "discount for students",
+      "college promo code",
+      "edu discount"
+    ],
+    "answer": "Yes. Verified students receive 15% off after confirming a valid university email address."
+  },
+  {
+    "category": "Billing",
+    "question": "What payment methods are accepted?",
+    "patterns": [
+      "pay with card",
+      "upi",
+      "credit card",
+      "debit card",
+      "payment options",
+      "cash on delivery"
+    ],
+    "answer": "We accept major credit/debit cards, UPI, net banking, and select digital wallets. Cash on delivery is available on eligible orders."
+  },
+  {
+    "category": "Orders & Shipping",
+    "question": "Can I cancel or change my order after placing it?",
+    "patterns": [
+      "cancel order",
+      "modify address",
+      "change shipping address",
+      "stop shipment"
+    ],
+    "answer": "Orders can be cancelled or edited within 1 hour of placement, before warehouse dispatch begins."
+  },
+  {
+    "category": "Returns & Refunds",
+    "question": "How long do refunds take to process?",
+    "patterns": [
+      "refund timeline",
+      "when will I get my refund",
+      "refund status"
+    ],
+    "answer": "Once your return is inspected, refunds are issued within 5–7 business days."
+  },
+  {
+    "category": "Support",
+    "question": "How can I contact customer support?",
+    "patterns": [
+      "customer care",
+      "support email",
+      "talk to human",
+      "helpdesk",
+      "contact us"
+    ],
+    "answer": "Reach us at support@example.com or via live chat Monday–Friday, 9:00 AM to 6:00 PM."
+  }
+]
