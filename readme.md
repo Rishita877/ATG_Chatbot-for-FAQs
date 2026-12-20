@@ -14,10 +14,10 @@ and delivers instant, accurate responses through an interactive chat interface.
 
 ### Tech Stack
 
-**Language**: Python
-**NLP & ML**: NLTK, scikit-learn (TfidfVectorizer, cosine_similarity)
-**Frontend**: Streamlit
-**Deployment**: Render
+-**Language**: Python
+-**NLP & ML**: NLTK, scikit-learn (TfidfVectorizer, cosine_similarity)
+-**Frontend**: Streamlit
+-**Deployment**: Render
 
 
 ### Conclusion
