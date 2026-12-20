@@ -23,7 +23,8 @@ and delivers instant, accurate responses through an interactive chat interface.
 **Deployment**: Render
 
 
-### Conclusion
+
+## Conclusion
 
 The **Support FAQ Assistant** demonstrates a complete, end-to-end NLP retrieval pipeline—from text preprocessing with **NLTK** and hybrid TF-IDF 
 cosine similarity matching with **scikit-learn**, to an interactive **Streamlit** interface deployed live on **Render**. By combining multi-pattern
